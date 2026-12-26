@@ -1,8 +1,8 @@
 # Setting Up and Running WRF from Scratch
+دليل تثبيت وتشغيل نموذج WRF من الصفر
 
-A step-by-step Arabic guide to building and running WRF on Ubuntu 24.04,
-based on the official NCAR/MMM compilation tutorial.
+An Arabic guide to installing WRF on Linux and running the idealized em_b_wave case.
 
-**Status:** Work in progress. Idealized case (em_b_wave) first, real-data forecast next.
+📄 [Download the guide (PDF)](SettingUp_and_Run_WRF_From_Scratch.pdf)
 
-**Author:** Ahmed Ismail Mohamed, BSc Atmospheric Sciences, Al-Azhar University
+**Author:** Ahmed Ismail Mohamed
